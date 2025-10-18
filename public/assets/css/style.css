@@ -1,0 +1,108 @@
+html, body{ margin: 0}
+
+.section-social-icons{
+    position: absolute;
+    top: 20%;
+    width: 100%;
+    /* background-color: blue; */
+}
+
+.buttons {
+    display: flex;
+    flex-direction: row;
+    column-gap: 30px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.circle {
+    position: absolute;
+    top: -12px;
+    right: -9px;
+    border: 0.1em solid #8f0013;
+    border-radius: 100%;
+    height: 32px;
+    width: 35px;
+    text-align: center;
+    background: #8f0013;
+}
+
+.circle p {
+margin-top: -3px;
+    margin-left: 2px;
+    font-size: 1.5em;
+    font-weight: bold;
+    font-family: sans-serif;
+    color: white;
+}
+
+.buttons .number-count {
+
+    border: 1px solid red;
+    background: red;
+    color: white;
+    border-radius: 50%;
+    right: 1px;
+    width: 28px;
+    height: 26px;
+    letter-spacing: 2px;
+    
+}
+
+.button-like,
+.button-dislike {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.button-like {
+    border: 2px solid #cad4e7;
+    color: #3b5998;
+    background-color: #eceef5;
+}
+
+.button-like:hover {
+    background-color: #d8e2f0;
+    border-color: #aabbd4;
+    transform: scale(1.05);
+}
+
+.button-dislike {
+    border: 2px solid #a80017;
+    color: #ffffff;
+    background-color: #c6001a;
+    transition: all 0.3s ease;
+}
+
+.button-dislike:hover {
+    background-color: #a80017;
+    border-color: #8f0013;
+    transform: scale(1.05);
+}
+
+
+
+
+.button-like, .button-dislike{
+
+    padding: 10px 20px;
+    border-radius: 10px;
+    position: relative;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+.button-like img, .button-dislike img{
+    width: 50px;
+
+}
